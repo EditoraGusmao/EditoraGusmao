@@ -31,6 +31,7 @@ O site da Gusmão Editora foi desenvolvido para apresentar seu catálogo de publ
 
 https://editoragusmao.github.io/EditoraGusmao/
 
+
 ## 📌 Atualizações
 
 O site está em constante desenvolvimento, recebendo melhorias, novas funcionalidades e atualizações em seu catálogo.
@@ -40,6 +41,9 @@ O site está em constante desenvolvimento, recebendo melhorias, novas funcionali
 **Gusmão Editora**
 
 Desenvolvido com HTML5, CSS3 e JavaScript.
+
+<img width="1900" height="865" alt="Captura de tela 2026-12-08 194939" src="https://github.com/user-attachments/assets/1f8ca4bd-4173-4617-95bb-54e49244dbeb" />
+
 
 ---
 
