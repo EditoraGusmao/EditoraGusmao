@@ -40,7 +40,7 @@ O site está em constante desenvolvimento, recebendo melhorias, novas funcionali
 
 **Gusmão Editora**
 
-Desenvolvido com HTML5, CSS3 e JavaScript.
+Desenvolvido com HTML5, CSS3, JavaScript, python (Django) e php.
 
 <img width="1900" height="865" alt="Captura de tela 2026-12-08 194939" src="https://github.com/user-attachments/assets/1f8ca4bd-4173-4617-95bb-54e49244dbeb" />
 
